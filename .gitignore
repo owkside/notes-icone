@@ -1,0 +1,10 @@
+# Notes et copies de secours : jamais dans le dépôt
+notes/
+.sauvegardes/
+*.txt
+# Anciennes copies de l'extension (v1 à v11), remplacées par l'historique Git
+versions/
+# Résultats du banc d'essai
+tests/resultats/
+# Zip fabriqué par outils/fabriquer-zip.sh
+dist/

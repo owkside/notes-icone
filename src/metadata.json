@@ -1,0 +1,11 @@
+{
+  "uuid": "notes-icone@owkside.github.io",
+  "name": "Notes Icône",
+  "description": "Une icône dans la barre du haut : un clic ouvre la liste des notes, un clic sur une note l'ouvre. Le texte est sauvegardé automatiquement.",
+  "shell-version": [
+    "51"
+  ],
+  "url": "https://github.com/owkside/notes-icone",
+  "version": 7,
+  "version-name": "1.0"
+}
