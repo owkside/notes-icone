@@ -1153,7 +1153,10 @@ class NotesButton extends PanelMenu.Button {
         const height = Math.max(0, node.get_length('min-height') - extra);
         this._baseHeight = height;
         this._extraHeight = extra;
+        // Hauteur minimale ET naturelle : sous GNOME 51, St.Entry alloue le texte d'aide à sa
+        // hauteur naturelle puis le centre ; avec toute la hauteur, il reste en haut à gauche
         this._hint.min_height = height;
+        this._hint.natural_height = height;
         this._queueFit();
     }
 
