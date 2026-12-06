@@ -1,5 +1,7 @@
 # Notes Icône
 
+![La liste des notes](captures/liste.png) ![Une note ouverte](captures/note.png)
+
 Extension GNOME Shell : une icône dans la barre du haut ouvre la liste de vos notes.
 Un clic sur une note l'ouvre ; le texte est enregistré automatiquement.
 
