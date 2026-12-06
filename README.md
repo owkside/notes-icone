@@ -1,5 +1,10 @@
 # Notes Icône
 
+> **English summary.** Notes Icône is a GNOME Shell extension: an icon in the top bar opens
+> your list of notes, each one a plain `.txt` file saved automatically. It targets
+> **GNOME Shell 51** and its interface is **in French only**. It was created with the help
+> of an AI (Claude, by Anthropic) and tested by its author. See [Installation](#installation).
+
 ![La liste des notes](captures/liste.png) ![Une note ouverte](captures/note.png)
 
 Extension GNOME Shell : une icône dans la barre du haut ouvre la liste de vos notes.
@@ -23,6 +28,25 @@ Un clic sur une note l'ouvre ; le texte est enregistré automatiquement.
 
 Version testée : **GNOME Shell 51** (Fedora 45, Wayland).
 
+### Depuis une version publiée (le plus simple)
+
+1. Téléchargez `notes-icone@owkside.github.io.shell-extension.zip` depuis la page
+   [Releases](https://github.com/owkside/notes-icone/releases/latest).
+2. Installez-le (adaptez le chemin si le zip est ailleurs) :
+
+   ```sh
+   gnome-extensions install --force ~/Téléchargements/notes-icone@owkside.github.io.shell-extension.zip
+   ```
+
+3. Déconnectez-vous puis reconnectez-vous (nécessaire sous Wayland).
+4. Activez l'extension :
+
+   ```sh
+   gnome-extensions enable notes-icone@owkside.github.io
+   ```
+
+### Depuis le code source
+
 ```sh
 git clone https://github.com/owkside/notes-icone.git
 cd notes-icone
@@ -30,11 +54,7 @@ cd notes-icone
 gnome-extensions install --force dist/notes-icone@owkside.github.io.shell-extension.zip
 ```
 
-Sous Wayland, déconnectez-vous puis reconnectez-vous, puis :
-
-```sh
-gnome-extensions enable notes-icone@owkside.github.io
-```
+Puis déconnexion, reconnexion et `gnome-extensions enable`, comme ci-dessus.
 
 ## Où sont les notes
 
